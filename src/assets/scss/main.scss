@@ -1,0 +1,86 @@
+@import url(./fonts.scss);
+
+:root {
+    --color: #000;
+    --bg: #fff;
+    --filter: invert(0%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+
+body {
+    font-family: 'Montserrat';
+    color: var(--color);
+    background: var(--bg);
+    transition: 0.5s;
+
+    &.active {
+        --color: #fff;
+        --bg: #000;
+        --filter: invert(100%);
+    }
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1224px;
+    width: 100%;
+    padding: 0 12px;
+    margin: 0 auto;
+
+    @media (max-width: 1400px) {
+        max-width: 1140px;
+    }
+
+    @media (max-width: 1200px) {
+        max-width: 960px;
+    }
+
+    @media (max-width: 992px) {
+        max-width: 720px;
+    }
+
+    @media (max-width: 768px) {
+        max-width: 540px;
+    }
+
+    @media (max-width: 576px) {
+        max-width: 100%;
+    }
+}
+
+button, input, textarea {
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    border: none;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+    resize: none;
+}
+
+.loading {
+    height: 80dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        max-width: 100%;
+        transition: 0.5s;
+        filter: var(--filter);
+    }
+}
